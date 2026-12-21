@@ -56,3 +56,7 @@ to the versioned ones.
 The framework can run the recommender and the validator with Claude through the Anthropic API
 (`pip install -e ".[llm]"`, key in `.env`, see `.env.example`). `analysis/pathway_llm.py --dry-run`
 estimates the cost without calling the API. No result of the article depends on these runs.
+
+## License and citation
+
+Source code (`src/`, `analysis/`, `tests/`) is released under the [MIT License](LICENSE). The Pulse trajectories (`data/`) and the results (`results/`) are released under [CC BY 4.0](LICENSE-DATA). To cite this repository, use the metadata in [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).

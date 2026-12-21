@@ -1,0 +1,20 @@
+Data license
+
+The contents of data/ (the eight Pulse Physiology Engine trajectories used in
+the evaluation) and results/ (the results of all 690 runs, the paired
+statistics and the tables) are licensed under the Creative Commons Attribution
+4.0 International License (CC BY 4.0):
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Copyright (c) 2026 Marx Viana, Elder Cirilo, Paulo Alencar, Donald Cowan, Carlos Lucena
+
+The trajectories in data/pulse/ were generated offline with the Pulse
+Physiology Engine 4.3.1 (Kitware, Apache License 2.0, https://pulse.kitware.com);
+the engine itself is not included in this repository.
+
+You may share and adapt the data for any purpose, provided you give
+appropriate credit (cite the article and this repository; see CITATION.cff),
+provide a link to the license, and indicate if changes were made.
+
+The source code (src/, analysis/, tests/) is licensed separately under the MIT
+License (see LICENSE).
