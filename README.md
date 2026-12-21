@@ -1,5 +1,7 @@
 # anaml2-clinical-pathways
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25503190.svg)](https://doi.org/10.5281/zenodo.25503190)
+
 Code and data for the article
 
 > M. Viana, E. Cirilo, P. Alencar, D. Cowan, C. Lucena.
@@ -59,4 +61,4 @@ estimates the cost without calling the API. No result of the article depends on 
 
 ## License and citation
 
-Source code (`src/`, `analysis/`, `tests/`) is released under the [MIT License](LICENSE). The Pulse trajectories (`data/`) and the results (`results/`) are released under [CC BY 4.0](LICENSE-DATA). To cite this repository, use the metadata in [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).
+Source code (`src/`, `analysis/`, `tests/`) is released under the [MIT License](LICENSE). The Pulse trajectories (`data/`) and the results (`results/`) are released under [CC BY 4.0](LICENSE-DATA). The repository is archived on Zenodo: DOI [10.5281/zenodo.25503190](https://doi.org/10.5281/zenodo.25503190) (all versions; version 1.0.0, submitted with the article, is [10.5281/zenodo.25503191](https://doi.org/10.5281/zenodo.25503191)). To cite it, use the metadata in [CITATION.cff](CITATION.cff) (GitHub shows a "Cite this repository" button).

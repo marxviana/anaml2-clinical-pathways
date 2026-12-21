@@ -4,6 +4,7 @@ title: "anaml2-clinical-pathways: code and data for 'Governed LLM-Assisted Adapt
 version: 1.0.0
 date-released: 2026-12-21
 license: MIT
+doi: 10.5281/zenodo.25503190
 repository-code: "https://github.com/marxviana/anaml2-clinical-pathways"
 type: software
 authors:
@@ -31,3 +32,10 @@ keywords:
   - alarm fatigue
   - norm adaptation
   - human oversight
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25503190
+    description: "Concept DOI (all versions)"
+  - type: doi
+    value: 10.5281/zenodo.25503191
+    description: "Version 1.0.0 (submitted with the article)"
